@@ -24,6 +24,7 @@ This project analyzes employee attrition using Power BI. The dashboard helps und
 
 ## Dashboard Preview
 See the uploaded dashboard screenshot in this repository.
+![HR Dashboard](image.png)
 
 ## Project Objective
 To analyze employee attrition and identify workforce trends that can support HR decision-making.# HR-Employee-Attrition-Dashboard
